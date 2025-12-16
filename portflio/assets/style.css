@@ -1,0 +1,173 @@
+:root {
+  --primary: #0d6efd;
+  --secondary: #e9f2ff;
+  --glass: rgba(255, 255, 255, 0.85);
+  --text: #0a1f44;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e1ecff, #f8fbff);
+  color: var(--text);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card {
+  background: var(--glass);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.12);
+  backdrop-filter: blur(8px);
+  margin-bottom: 20px;
+}
+
+header {
+  background: var(--primary);
+  color: #fff;
+  padding: 16px 0;
+  margin-bottom: 30px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-links a, .nav-links form button {
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn {
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 8px 16px rgba(13, 110, 253, 0.18);
+}
+
+.btn.secondary {
+  background: #0a58ca;
+}
+
+.btn.linkish {
+  background: transparent;
+  box-shadow: none;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d5e3ff;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+label {
+  font-weight: 600;
+}
+
+.flex {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.flex > div {
+  flex: 1;
+  min-width: 220px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.status.bekliyor { background: #fff3cd; color: #8a6d3b; }
+.status.atandi { background: #cfe2ff; color: #084298; }
+.status.tamamlandi { background: #d1e7dd; color: #0f5132; }
+
+.timeline {
+  border-left: 3px solid var(--primary);
+  padding-left: 16px;
+}
+
+.timeline-item {
+  margin-bottom: 16px;
+}
+
+.alert {
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.alert.success { background: #d1e7dd; color: #0f5132; }
+.alert.error { background: #f8d7da; color: #842029; }
+
+.badge {
+  background: var(--secondary);
+  color: var(--text);
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.footer {
+  text-align: center;
+  padding: 18px 0;
+  color: #567;
+}
+
+@media (max-width: 700px) {
+  .navbar { flex-direction: column; align-items: flex-start; gap: 10px; }
+  header { position: static; }
+}
