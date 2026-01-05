@@ -1,0 +1,275 @@
+.buton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1.1rem;
+  border-radius: 12px;
+  background: var(--birincil);
+  color: #fff;
+  border: 1px solid var(--birincil);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buton:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--golge);
+}
+
+.buton-ince {
+  background: transparent;
+  color: var(--birincil);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.hamburger {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--cerceve);
+  background: #fff;
+  display: grid;
+  place-items: center;
+  gap: 4px;
+  padding: 10px;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--metin);
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 0;
+  display: none;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: absolute;
+  top: 64px;
+  right: 1rem;
+  background: #fff;
+  border: 1px solid var(--cerceve);
+  border-radius: 12px;
+  box-shadow: var(--golge);
+  min-width: 200px;
+}
+
+.menu a {
+  padding: 0.5rem 0.75rem;
+  display: block;
+  border-radius: 8px;
+}
+
+.menu a.aktif {
+  color: var(--birincil);
+  font-weight: 700;
+}
+
+.menu.acik {
+  display: flex;
+}
+
+.kart {
+  border: 1px solid var(--cerceve);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--golge);
+  height: 100%;
+}
+
+.kart-gorsel img {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.kart-icerik {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.kart-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kategori-etiket {
+  font-size: 0.9rem;
+  color: var(--birincil);
+  font-weight: 600;
+}
+
+.okuma-suresi {
+  color: var(--gri);
+}
+
+.kart-baslik {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.kart-ozet {
+  flex: 1;
+}
+
+.kart-alt {
+  display: flex;
+  justify-content: space-between;
+  color: var(--gri);
+  font-size: 0.95rem;
+}
+
+.sayfalama {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.sayfalama ul {
+  display: flex;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sayfa-dugme {
+  border: 1px solid var(--cerceve);
+  background: #fff;
+  padding: 0.5rem 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sayfa-dugme.aktif {
+  background: var(--birincil);
+  color: #fff;
+  border-color: var(--birincil);
+}
+
+.toc {
+  position: sticky;
+  top: 96px;
+  border: 1px solid var(--cerceve);
+  border-radius: var(--radius);
+  padding: 1rem;
+  background: var(--acik);
+}
+
+.toc h2 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.toc ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.toc li {
+  line-height: 1.4;
+}
+
+.toc .seviye-3 {
+  margin-left: 0.75rem;
+}
+
+.alt {
+  margin-top: auto;
+  border-top: 1px solid var(--cerceve);
+  background: #fff;
+}
+
+.alt-icerik {
+  padding: 1.25rem 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.alt-linkler {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.alt-alt {
+  padding: 0.75rem 0;
+  text-align: center;
+  color: var(--gri);
+  font-size: 0.95rem;
+}
+
+.secim-etiket select,
+input[type="search"] {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--cerceve);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.icerik-govde a {
+  color: var(--birincil);
+  text-decoration: underline;
+}
+
+.icerik-govde code {
+  background: var(--acik);
+  padding: 0.15rem 0.3rem;
+  border-radius: 6px;
+}
+
+.icerik-govde pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 1rem;
+  border-radius: 12px;
+  overflow: auto;
+}
+
+@media (min-width: 960px) {
+  .menu {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    gap: 0.75rem;
+    padding: 0;
+  }
+
+  .menu a {
+    padding: 0.35rem 0.5rem;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .alt-icerik {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}

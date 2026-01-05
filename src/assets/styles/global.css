@@ -1,0 +1,301 @@
+:root {
+  --metin: #0f172a;
+  --gri: #475569;
+  --acik: #f8fafc;
+  --birincil: #2563eb;
+  --birincil-acik: #e0e7ff;
+  --cerceve: #e2e8f0;
+  --golge: 0 10px 30px rgba(15, 23, 42, 0.06);
+  --radius: 16px;
+  --font: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--metin);
+  background: #fff;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--birincil);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+  color: #0b1221;
+}
+
+p {
+  margin: 0 0 1rem;
+  color: var(--gri);
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+.kapsayici {
+  width: min(1120px, 100% - 2rem);
+  margin: 0 auto;
+}
+
+.icerik {
+  padding: 1rem 0 4rem;
+}
+
+.sayfa {
+  padding: 1rem 0 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.butonlar {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: -999px;
+  background: var(--birincil);
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.gizli {
+  position: absolute;
+  left: -9999px;
+}
+
+.uygulama {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.ust {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid var(--cerceve);
+  z-index: 999;
+}
+
+.ust-icerik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+}
+
+.kahraman {
+  padding: 2rem 0;
+}
+
+.kahraman h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.bolum {
+  margin: 2.5rem 0;
+}
+
+.bolum-baslik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.baglanti {
+  color: var(--birincil);
+  font-weight: 600;
+}
+
+.etiket {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--birincil);
+  background: var(--birincil-acik);
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+}
+
+.kategori-listesi {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.kategori-kart {
+  padding: 1rem;
+  border: 1px solid var(--cerceve);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--golge);
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+.kategori-kart:hover {
+  transform: translateY(-2px);
+}
+
+.arama-formu {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.arama-sonuc {
+  margin-bottom: 1rem;
+  color: var(--gri);
+}
+
+.yazi {
+  background: #fff;
+  border: 1px solid var(--cerceve);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: var(--golge);
+}
+
+.yazi-baslik h1 {
+  margin-top: 0.3rem;
+  font-size: 1.8rem;
+}
+
+.yazi-meta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  color: var(--gri);
+  font-size: 0.95rem;
+}
+
+.yazi-gorsel {
+  margin: 1.25rem 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.yazi-icerik {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.icerik-govde h2 {
+  margin-top: 1.5rem;
+}
+
+.icerik-govde h3 {
+  margin-top: 1rem;
+}
+
+.icerik-govde p,
+.icerik-govde li {
+  color: var(--gri);
+}
+
+.icerik-govde blockquote {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-left: 4px solid var(--birincil);
+  background: var(--acik);
+  border-radius: 12px;
+}
+
+.paylasim {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.merkezli {
+  text-align: center;
+}
+
+.fokus:focus,
+button:focus,
+a:focus,
+select:focus,
+input:focus {
+  outline: 2px solid var(--birincil);
+  outline-offset: 2px;
+}
+
+@media (min-width: 720px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kategori-listesi {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kahraman {
+    padding: 3rem 0;
+  }
+}
+
+@media (min-width: 960px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .yazi-icerik {
+    grid-template-columns: 260px 1fr;
+    align-items: start;
+  }
+}
